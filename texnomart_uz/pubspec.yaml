@@ -1,0 +1,51 @@
+name: texnomart_uz
+description: "Texnomart clone"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  retrofit: ^4.9.1
+  json_annotation: ^4.9.0
+  dio: ^5.9.0
+  freezed: ^3.2.3
+  freezed_annotation: ^3.1.0
+  get_it: ^9.2.0
+  flutter_bloc: ^9.1.1
+  talker_dio_logger: ^5.1.7
+  equatable: ^2.0.7
+  dartz: ^0.10.1
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.4.1
+  carousel_slider: ^5.0.0
+  smooth_page_indicator: ^1.2.0+3
+  flutter_widget_from_html: ^0.17.1
+  flutter_html: ^3.0.0-beta.2
+  stream_transform: ^2.1.1
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  retrofit_generator: ^10.0.1
+  build_runner: ^2.6.0
+  json_serializable: ^6.10.0
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+

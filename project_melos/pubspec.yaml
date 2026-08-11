@@ -1,0 +1,55 @@
+name: project_melos
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Navigation
+  go_router: ^17.1.0
+
+  # Dependency Injection
+  get_it: ^8.0.3
+
+  # Permission
+  permission_handler: ^12.0.1
+
+
+  core:
+    path: packages/core
+  domain:
+    path: packages/domain
+  data:
+    path: packages/data
+  presentation:
+    path: packages/presentation
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  melos: ^7.4.0
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: AlumniSans
+      fonts:
+        - asset: assets/fonts/AlumniSans-Bold.ttf

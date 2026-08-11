@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "889036570374",
+    "project_id": "kozrinka-demo",
+    "storage_bucket": "kozrinka-demo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889036570374:android:ce6d3f76617de2264ca887",
+        "android_client_info": {
+          "package_name": "uz.tima.texnomart.texnomart_uz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "889036570374-ak4ocmg37cs1cpjnuld738ajcmsvpatu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYVV8P4TAIbHTHB-93vFT6q1ZAPBbM7M0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "889036570374-ak4ocmg37cs1cpjnuld738ajcmsvpatu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "889036570374",
+    "project_id": "kozrinka-demo",
+    "storage_bucket": "kozrinka-demo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889036570374:android:e59e8e2a3eeb69c04ca887",
+        "android_client_info": {
+          "package_name": "uz.tima.wher_are_my_friends"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "889036570374-ak4ocmg37cs1cpjnuld738ajcmsvpatu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYVV8P4TAIbHTHB-93vFT6q1ZAPBbM7M0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "889036570374-ak4ocmg37cs1cpjnuld738ajcmsvpatu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "889036570374-3cb7iphfocg07bm795uo15vfqodnml89.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "uz.tima.wherAreMyFriends"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

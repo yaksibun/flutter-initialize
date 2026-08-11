@@ -1,0 +1,54 @@
+name: project_melos
+
+packages:
+  - packages/**
+  - .
+
+command:
+  bootstrap:
+    runPubGetInParallel: true
+    usePubspecOverrides: true
+
+  version:
+    branch: main
+    message: "chore(release): publish packages"
+
+scripts:
+  analyze:
+    run: melos exec -- flutter analyze
+    description: Flutter analyze barcha paketlarda
+
+  format:
+    run: melos exec -- dart format . --set-exit-if-changed
+    description: Code formatni tekshirish
+
+  format:fix:
+    run: melos exec -- dart format . --fix
+    description: Code formatni tuzatish
+
+  test:
+    run: melos exec --fail-fast -- flutter test
+    description: Testlarni ishga tushirish
+
+  test:coverage:
+    run: melos exec -- flutter test --coverage
+    description: Test coverage
+
+  clean:
+    run: melos exec -- flutter clean
+    description: Build fayllarini tozalash
+
+  get:
+    run: melos exec -- flutter pub get
+    description: Dependencies yuklash
+
+  upgrade:
+    run: melos exec -- flutter pub upgrade
+    description: Dependencies yangilash
+
+  check:
+    run: |
+      melos run analyze &&
+      melos run format &&
+      melos run test
+    description: Barcha tekshiruvlarni o'tkazish

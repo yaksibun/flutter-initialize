@@ -1,0 +1,46 @@
+name: project_melos_new_version
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+workspace:
+  - packages/data
+  - packages/domain
+  - apps/app_demo
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  melos: ^7.4.0
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+melos:
+
+  scripts:
+    build:
+      run: dart run build_runner build --delete-conflicting-outputs
+      exec:
+      concurrency: 4
+      packageFilters:
+        dependsOn: build_runner
+
+    get:
+      exec: flutter pub get
+      concurrency: 4
+      description: "Barcha paketlar uchun 'flutter pub get' ni ishga tushiradi"
